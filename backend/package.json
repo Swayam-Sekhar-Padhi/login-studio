@@ -1,0 +1,14 @@
+{
+  "name": "login-studio-backend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "LOGIN STUDIO Backend — Lightweight read-only REST API serving login templates, categories, source code, and ZIP archives.",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "jszip": "^3.10.1"
+  }
+}

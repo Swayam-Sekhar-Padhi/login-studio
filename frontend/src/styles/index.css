@@ -1,0 +1,175 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  code, pre {
+    font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+/* Subtle marketplace dot grid */
+.bg-studio-grid {
+  background-image: radial-gradient(circle at 1px 1px, rgba(15, 23, 42, 0.08) 1px, transparent 0);
+  background-size: 28px 28px;
+}
+
+.dark .bg-studio-grid {
+  background-image: radial-gradient(circle at 1px 1px, rgba(255, 255, 255, 0.07) 1px, transparent 0);
+  background-size: 28px 28px;
+}
+
+/* Refined scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(113, 113, 122, 0.3);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(113, 113, 122, 0.5);
+}
+
+/* Code viewer syntax highlighting (GitHub Dark / One Dark inspired) */
+.code-viewer {
+  background: #0d1117;
+  color: #e6edf3;
+}
+
+.tok-comment {
+  color: #8b949e;
+  font-style: italic;
+}
+
+.tok-tag {
+  color: #7ee787;
+}
+
+.tok-attr {
+  color: #79c0ff;
+}
+
+.tok-string {
+  color: #a5d6ff;
+}
+
+.tok-keyword {
+  color: #ff7b72;
+}
+
+.tok-fn {
+  color: #d2a8ff;
+}
+
+.tok-number {
+  color: #f2cc60;
+}
+
+.tok-prop {
+  color: #79c0ff;
+}
+
+.tok-selector {
+  color: #7ee787;
+}
+
+.tok-atrule {
+  color: #ff7b72;
+}
+
+.tok-punct {
+  color: #8b949e;
+}
+
+.tok-heading {
+  color: #79c0ff;
+  font-weight: 600;
+}
+
+.tok-bool {
+  color: #f2cc60;
+}
+
+/* Light-mode code viewer override */
+.code-viewer-light {
+  background: #f8fafc;
+  color: #1e293b;
+}
+
+.code-viewer-light .tok-comment {
+  color: #64748b;
+}
+
+.code-viewer-light .tok-tag {
+  color: #0f766e;
+}
+
+.code-viewer-light .tok-attr {
+  color: #1d4ed8;
+}
+
+.code-viewer-light .tok-string {
+  color: #0369a1;
+}
+
+.code-viewer-light .tok-keyword {
+  color: #be123c;
+}
+
+.code-viewer-light .tok-fn {
+  color: #7e22ce;
+}
+
+.code-viewer-light .tok-number {
+  color: #b45309;
+}
+
+.code-viewer-light .tok-prop {
+  color: #1d4ed8;
+}
+
+.code-viewer-light .tok-selector {
+  color: #0f766e;
+}
+
+.code-viewer-light .tok-atrule {
+  color: #be123c;
+}
+
+.code-viewer-light .tok-punct {
+  color: #64748b;
+}
+
+.code-viewer-light .tok-heading {
+  color: #1d4ed8;
+}
+
+.code-viewer-light .tok-bool {
+  color: #b45309;
+}
+
+/* Hide scrollbars on horizontal category strip while keeping scrolling */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

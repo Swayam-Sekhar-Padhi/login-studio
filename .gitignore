@@ -1,0 +1,16 @@
+# Dependencies & builds (never upload these to GitHub)
+node_modules/
+dist/
+
+# Secrets & environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+
+# Logs & OS junk
+*.log
+.DS_Store
+Thumbs.db
