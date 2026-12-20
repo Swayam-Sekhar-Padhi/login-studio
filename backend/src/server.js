@@ -18,7 +18,11 @@ const server = http.createServer(async (req, res) => {
   }
 });
 
-server.listen(config.port, config.host, () => {
-  console.log(`LOGIN STUDIO API running at http://${config.host}:${config.port}`);
-  console.log(`Allowed CORS origins: ${config.corsOrigins.join(', ')}`);
-});
+if (!process.env.VERCEL) {
+  server.listen(config.port, config.host, () => {
+    console.log(`LOGIN STUDIO API running at http://${config.host}:${config.port}`);
+    console.log(`Allowed CORS origins: ${config.corsOrigins.join(', ')}`);
+  });
+}
+
+export default server;

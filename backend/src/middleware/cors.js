@@ -7,8 +7,11 @@ import { config } from '../config/env.js';
 export function applyCors(req, res) {
   const origin = req.headers.origin;
   const allowAll = config.corsOrigins.includes('*');
+  const vercelOrigin = process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : null;
+  const isAllowed =
+    origin && (allowAll || config.corsOrigins.includes(origin) || origin === vercelOrigin);
 
-  if (origin && (allowAll || config.corsOrigins.includes(origin))) {
+  if (isAllowed) {
     res.setHeader('Access-Control-Allow-Origin', origin);
     res.setHeader('Vary', 'Origin');
   } else if (!origin && config.nodeEnv !== 'production') {
